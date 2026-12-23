@@ -23,7 +23,7 @@ Tabel `projects` dibuat otomatis saat server pertama kali jalan.
 | `DATABASE_URL` | Connection string Neon (`...?sslmode=require`) |
 | `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Kredensial Cloudinary |
 | `CLOUDINARY_FOLDER` | Folder gambar (default `portfolio/projects`) |
-| `CORS_ORIGINS` | Domain frontend, pisahkan dengan koma (kosong = same-origin / proxy Vite) |
+| `CORS_ORIGINS` | Domain frontend, pisahkan dengan koma (kosong = `https://askara-studio-three.vercel.app`) |
 
 ## Endpoint
 

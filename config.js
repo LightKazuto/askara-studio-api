@@ -36,6 +36,6 @@ export const config = {
   port: Number(process.env.PORT) || 3001,
   databaseUrl: process.env.DATABASE_URL,
   cloudinaryFolder: process.env.CLOUDINARY_FOLDER || "portfolio/projects",
-  // Pisahkan dengan koma. Kosong = hanya same-origin (proxy Vite / dist).
-  corsOrigins: (process.env.CORS_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean),
+  // Pisahkan dengan koma. Kosong = domain frontend production.
+  corsOrigins: (process.env.CORS_ORIGINS || "https://askara-studio-three.vercel.app").split(",").map((s) => s.trim()).filter(Boolean),
 };
